@@ -4823,6 +4823,7 @@ adyoulike.com, 7188dca3f90a6ac74786bf18937a78e7, RESELLER, 4ad745ead2958bf7
 adyoulike.com, 88259a6140f9099d6241096822510435, RESELLER, 4ad745ead2958bf7
 adyoulike.com, 95dcbc06a550cd02bc6ad7371dd000c7, RESELLER, 4ad745ead2958bf7
 adyoulike.com, 9b11b945466734daf080ea52ac771ff3, RESELLER, 4ad745ead2958bf7
+facebook.com, 233810142893967, DIRECT, c3e20eee3f780d68
 adyoulike.com, d1c20b0237962262cf55cf51ef0173e2, RESELLER, 4ad745ead2958bf7
 adyoulike.com, d56e3e148de35ef3f2fc06a8fe3a5d1a, RESELLER, 4ad745ead2958bf7
 adyoulike.com, e36407c5c3afd379c6d42954b65eb621, RESELLER, 4ad745ead2958bf7
